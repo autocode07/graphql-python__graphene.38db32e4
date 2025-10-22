@@ -7,7 +7,7 @@ from .structures import NonNull
 from .utils import get_type
 
 
-class Argument(MountedType):
+class Argument():
 
     def __init__(self, type, default_value=None, description=None, name=None, required=False, _creation_counter=None):
         super(Argument, self).__init__(_creation_counter=_creation_counter)
